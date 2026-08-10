@@ -35,6 +35,31 @@
 | 台88線快速公路大寮交流道、國道七號（2026年動工、2030通車） | `productfact-20260811-001/A @p.11, p.14 交通機能` |
 | 出門即是鳳林商圈；8分鐘捷運橘線、5分鐘上寮商圈、12分鐘鳳山火車站商圈、13分鐘後庄商圈 | `productfact-20260811-001/A @p.18 機能商圈` |
 
+---
+
+| Field | Value |
+|---|---|
+| `source_id` | `productfact-20260811-002` |
+| `evidence_class` | `A`（業主自陳事項） |
+| `source_license` | `brand_owned` |
+| Source type | 業主對話確認事項記錄（product doc） |
+| File path | `inputs/productfacts/業主對話確認事項-20260811.md` |
+| Content hash（SHA-256） | `b878863bb37865ed091500d2ad5bde4cdcc8ea188b343a7160537c7b293f5d70` |
+| Registration date | 2026-08-11 |
+| Authorization proof | 不適用（`brand_owned`） |
+| `attribution` | 不適用 |
+| License terms | 不適用 |
+| Citable scope | 不適用 |
+
+### 這份來源支持的主張
+
+| 主張 | Locator |
+|---|---|
+| 吉隆天曜為電梯大樓 | `productfact-20260811-002/A @第1點` |
+| 大寮地區高齡化明顯，長輩住透天/公寓爬樓梯行動不便，是換屋族換屋動機 | `productfact-20260811-002/A @第2點` |
+| 車位數（95）少於總戶數（105），部分首購/自備款有限買方可選不含車位方案，降低總價門檻 | `productfact-20260811-002/A @第3點` |
+| 建商為吉隆建設，龍登國際廣告為執行本案廣告投放的廣告公司，非建商 | `productfact-20260811-002/A @第4點` |
+
 ## 使用備註
 
 - **社會證明類數字**（「2000+戶家庭」）需標 `evidence_class: E`，不可跟一般產品規格（`A`）混用同一類；文案裡若引用，要註明是吉隆建設全公司累積數字，非本案已售數字。
