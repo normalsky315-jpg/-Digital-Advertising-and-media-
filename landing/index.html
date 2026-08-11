@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>吉隆天曜｜大寮在地換屋首選・接待中心開樽倒數</title>
+<meta name="description" content="吉隆天曜，高雄大寮鳳林三路新預售案。在地換屋首選，首購輕鬆成家。接待中心開樽倒數，早鳥登記享優惠。">
+<!-- TODO: Meta Pixel 基礎碼 -->
+<!-- TODO: GA4 gtag.js -->
+<!-- TODO: Google Ads 轉換碼 -->
+<style>
+  :root{
+    --primary:#8a6d3b;      /* 品牌金棕，依 VI 調整 */
+    --dark:#2b2b2b;
+    --light:#faf8f4;
+    --accent:#c0392b;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:"Noto Sans TC","PingFang TC",sans-serif;color:var(--dark);background:var(--light);line-height:1.7}
+  .container{max-width:720px;margin:0 auto;padding:0 20px}
+  section{padding:48px 0}
+  h2{font-size:1.5rem;margin-bottom:16px;color:var(--primary)}
+  .btn{display:inline-block;background:var(--primary);color:#fff;padding:14px 32px;border-radius:6px;text-decoration:none;font-weight:700;border:none;font-size:1rem;cursor:pointer}
+  .btn-accent{background:var(--accent)}
+
+  /* Hero */
+  .hero{background:var(--dark);color:#fff;text-align:center;padding:64px 20px}
+  .hero h1{font-size:2rem;letter-spacing:.2em;margin-bottom:8px}
+  .hero .sub{opacity:.85;margin-bottom:20px}
+  .countdown{font-size:1.1rem;margin:16px 0;color:#f0c674}
+
+  /* 卡片 */
+  .cards{display:grid;gap:16px;grid-template-columns:1fr}
+  @media(min-width:600px){.cards{grid-template-columns:1fr 1fr}}
+  .card{background:#fff;border-radius:8px;padding:20px;box-shadow:0 2px 8px rgba(0,0,0,.06)}
+  .card h3{color:var(--primary);margin-bottom:8px}
+
+  /* 試算器 */
+  .calc{background:#fff;border-radius:8px;padding:24px;box-shadow:0 2px 8px rgba(0,0,0,.06)}
+  .calc label{display:block;margin:12px 0 4px;font-weight:700}
+  .calc input,.calc select{width:100%;padding:10px;border:1px solid #ccc;border-radius:6px;font-size:1rem}
+  .calc .result{margin-top:16px;padding:16px;background:var(--light);border-radius:6px;font-size:1.05rem}
+  .calc .result strong{color:var(--accent);font-size:1.3rem}
+
+  /* 表單 */
+  .form-section{background:var(--primary)}
+  .form-section h2{color:#fff}
+  form{background:#fff;border-radius:8px;padding:24px}
+  form label{display:block;margin:12px 0 4px;font-weight:700}
+  form input,form select{width:100%;padding:12px;border:1px solid #ccc;border-radius:6px;font-size:1rem}
+  form .btn{width:100%;margin-top:20px}
+  .privacy{font-size:.8rem;color:#666;margin-top:12px}
+  footer{padding:24px;text-align:center;font-size:.8rem;color:#888}
+</style>
+</head>
+<body>
+
+<!-- ===== Hero ===== -->
+<header class="hero">
+  <h1>吉隆天曜</h1>
+  <p class="sub">高雄大寮・鳳林三路318號｜吉隆建設 新預售案</p>
+  <p class="countdown">接待中心開樽倒數 <span id="countdown-days">--</span> 天</p>
+  <p style="margin-bottom:20px">前 50 組登記享早鳥優惠｜剩餘名額有限</p>
+  <a class="btn btn-accent" href="#form">立即登記，開樽首波邀請</a>
+</header>
+
+<!-- ===== 換屋族版（Meta 廣告預設導流）===== -->
+<section id="local">
+  <div class="container">
+    <h2>大寮人，換屋不用離開大寮</h2>
+    <p style="margin-bottom:20px">孩子的學區不變、爸媽的市場不變、你的老朋友都還在。在熟悉的生活圈，升級你的居住品質。</p>
+    <div class="cards">
+      <div class="card"><h3>坪數配置</h3><p><!-- TODO: 2房/3房 平面配置示意 -->2房、3房多元格局，滿足換屋家庭需求。</p></div>
+      <div class="card"><h3>學區生活圈</h3><p><!-- TODO: 學區/市場/公園 步行分鐘數 -->國小學區、傳統市場、公園綠地，步行可達。</p></div>
+      <div class="card"><h3>電梯・平面車位</h3><p>告別老公寓爬樓梯的日子，新制耐震、電梯直達。</p></div>
+      <div class="card"><h3>在地建商</h3><p>吉隆建設在地經營45年，鳳山國中對面地標作品「吉隆天森」即為代表作，口碑有據。</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 首購族版（Google 廣告優先導流至 #first-home）===== -->
+<section id="first-home" style="background:#fff">
+  <div class="container">
+    <h2>用租金的預算，在大寮成家</h2>
+    <p style="margin-bottom:20px">總價親民、低自備方案，第一個家比你想的更近。</p>
+
+    <div class="calc" id="calculator">
+      <h3 style="color:var(--primary);margin-bottom:8px">總價試算工具</h3>
+      <label for="calc-price">總價（萬元）</label>
+      <input type="number" id="calc-price" value="800" min="100" step="10">
+      <label for="calc-downpct">自備款成數</label>
+      <select id="calc-downpct">
+        <option value="0.1">1 成</option>
+        <option value="0.15">1.5 成</option>
+        <option value="0.2" selected>2 成</option>
+        <option value="0.3">3 成</option>
+      </select>
+      <label for="calc-rate">房貸利率（%）</label>
+      <input type="number" id="calc-rate" value="2.2" step="0.01" min="0.5">
+      <label for="calc-years">貸款年期</label>
+      <select id="calc-years">
+        <option value="20">20 年</option>
+        <option value="30" selected>30 年</option>
+        <option value="40">40 年</option>
+      </select>
+      <div class="result" id="calc-result">
+        自備款約 <strong id="r-down">--</strong> 萬｜貸款 <strong id="r-loan">--</strong> 萬<br>
+        每月本息攤還約 <strong id="r-monthly">--</strong> 元
+      </div>
+      <p style="font-size:.8rem;color:#888;margin-top:8px">＊試算僅供參考，實際貸款條件依銀行核定為準。</p>
+      <a class="btn" href="#form" style="margin-top:16px">預約了解貸款方案</a>
+    </div>
+
+    <div class="cards" style="margin-top:24px">
+      <div class="card"><h3>貸款方案</h3><p><!-- TODO: 新青安/低自備方案細節 -->新青安等政策房貸適用資訊，專人協助試算。</p></div>
+      <div class="card"><h3>生活機能地圖</h3><p><!-- TODO: 嵌入 Google Map -->通勤前鎮、小港、高軟時間與周邊機能一目瞭然。</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 表單 ===== -->
+<section id="form" class="form-section">
+  <div class="container">
+    <h2>搶先登記｜開樽首波邀請</h2>
+    <form id="lead-form">
+      <label for="f-name">姓名 *</label>
+      <input type="text" id="f-name" name="name" required>
+      <label for="f-phone">電話 *</label>
+      <input type="tel" id="f-phone" name="phone" required pattern="09\d{8}" placeholder="09xxxxxxxx">
+      <label for="f-residence">目前居住地 *</label>
+      <select id="f-residence" name="residence" required>
+        <option value="">請選擇</option>
+        <option>大寮區</option>
+        <option>鳳山區</option>
+        <option>小港區</option>
+        <option>林園區</option>
+        <option>高雄市其他區</option>
+        <option>外縣市</option>
+      </select>
+      <label for="f-budget">購屋預算區間 *</label>
+      <select id="f-budget" name="budget" required>
+        <option value="">請選擇</option>
+        <option>600 萬以下</option>
+        <option>600-800 萬</option>
+        <option>800-1000 萬</option>
+        <option>1000-1200 萬</option>
+        <option>1200 萬以上</option>
+      </select>
+      <!-- 隱藏欄位：UTM 與客群版本，由 JS 自動填入 -->
+      <input type="hidden" name="segment" id="f-segment" value="換屋族">
+      <input type="hidden" name="utm_source" id="f-utm-source">
+      <input type="hidden" name="utm_medium" id="f-utm-medium">
+      <input type="hidden" name="utm_campaign" id="f-utm-campaign">
+      <input type="hidden" name="utm_content" id="f-utm-content">
+      <button type="submit" class="btn btn-accent" id="f-submit">送出登記</button>
+      <p class="privacy">送出即表示同意<a href="#privacy">隱私權聲明</a>：您的資料僅用於本案資訊通知，可隨時要求查詢或刪除。</p>
+    </form>
+  </div>
+</section>
+
+<footer id="privacy">
+  <p>吉隆天曜｜吉隆建設　接待中心：高雄市大寮區鳳林三路318號</p>
+  <p><!-- TODO: 建照號碼、廣告合規聲明 -->本廣告內容僅供參考，實際以現場公告為準。</p>
+</footer>
+
+<script>
+/* ===== 設定 ===== */
+var FORM_ENDPOINT = 'YOUR_GAS_WEBAPP_URL';       // TODO: 填入 GAS Web App 部署 URL
+var LINE_OA_URL   = 'https://lin.ee/YOUR_LINE';  // TODO: 填入 LINE OA 加好友連結（或 LIFF URL）
+var OPENING_DATE  = '2026-08-15';                // TODO: 開樽日確定後回填
+
+/* 開樽倒數 */
+(function(){
+  var d = Math.ceil((new Date(OPENING_DATE) - new Date()) / 864e5);
+  document.getElementById('countdown-days').textContent = d > 0 ? d : 0;
+})();
+
+/* UTM 自動帶入隱藏欄位 + 依入口判定客群 */
+(function(){
+  var p = new URLSearchParams(location.search);
+  ['source','medium','campaign','content'].forEach(function(k){
+    document.getElementById('f-utm-'+k).value = p.get('utm_'+k) || '';
+  });
+  if (location.hash === '#first-home' || (p.get('utm_content')||'').indexOf('firsthome') === 0) {
+    document.getElementById('f-segment').value = '首購族';
+  }
+})();
+
+/* 總價試算器 */
+(function(){
+  var ids = ['calc-price','calc-downpct','calc-rate','calc-years'];
+  function calc(){
+    var price = +document.getElementById('calc-price').value || 0;   // 萬
+    var downPct = +document.getElementById('calc-downpct').value;
+    var rate = (+document.getElementById('calc-rate').value || 0) / 100 / 12;
+    var n = (+document.getElementById('calc-years').value) * 12;
+    var down = price * downPct;
+    var loan = price - down;
+    var loanNTD = loan * 1e4;
+    var monthly = rate > 0 ? loanNTD * rate * Math.pow(1+rate,n) / (Math.pow(1+rate,n)-1) : loanNTD / n;
+    document.getElementById('r-down').textContent = down.toFixed(0);
+    document.getElementById('r-loan').textContent = loan.toFixed(0);
+    document.getElementById('r-monthly').textContent = Math.round(monthly).toLocaleString();
+    /* 追蹤：試算器使用（每 session 一次即可，先簡單發） */
+    if (window.fbq && !window.__calcTracked){ fbq('trackCustom','Calculator'); window.__calcTracked = true; }
+  }
+  ids.forEach(function(id){ document.getElementById(id).addEventListener('input', calc); });
+  calc();
+})();
+
+/* 表單送出 → GAS → 導 LINE */
+document.getElementById('lead-form').addEventListener('submit', function(e){
+  e.preventDefault();
+  var btn = document.getElementById('f-submit');
+  btn.disabled = true; btn.textContent = '送出中…';
+  var data = {};
+  new FormData(this).forEach(function(v,k){ data[k]=v; });
+  fetch(FORM_ENDPOINT, {
+    method:'POST',
+    body: JSON.stringify(data)   /* GAS doPost 以 text/plain 收避免 CORS preflight */
+  })
+  .then(function(r){ return r.json(); })
+  .then(function(res){
+    if (res.status === 'ok') {
+      if (window.fbq) fbq('track','Lead');
+      if (window.gtag) gtag('event','generate_lead');
+      alert('登記成功！接下來將導向 LINE 官方帳號，獲得開樽第一手資訊。');
+      location.href = LINE_OA_URL;
+    } else if (res.status === 'duplicate') {
+      alert('這支電話已經登記過囉！開樽資訊將透過 LINE 通知您。');
+      location.href = LINE_OA_URL;
+    } else {
+      throw new Error(res.message || 'unknown');
+    }
+  })
+  .catch(function(){
+    alert('送出失敗，請稍後再試，或直接加入 LINE 官方帳號登記。');
+  })
+  .finally(function(){ btn.disabled = false; btn.textContent = '送出登記'; });
+});
+</script>
+</body>
+</html>
